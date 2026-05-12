@@ -1,6 +1,7 @@
 # snowBrain
 
 [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/kaarthik108/snowbrain&project-name=snowbrain&repo-name=snowbrain)
+[![Deploy to PandaStack](https://dashboard.pandastack.io/deploy-button.svg)](https://dashboard.pandastack.io/deploy?repo=kaarthik108/snowBrain&type=static&buildCmd=npm+run+build&outputDir=dist)
 
 
 
@@ -137,6 +138,7 @@ Note: Vercel build is automatically blocked on folders code-plugin, embed and re
 
 ## One-Click Deploy
 [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/kaarthik108/snowbrain&project-name=snowbrain&repo-name=snowbrain)
+[![Deploy to PandaStack](https://dashboard.pandastack.io/deploy-button.svg)](https://dashboard.pandastack.io/deploy?repo=kaarthik108/snowBrain&type=static&buildCmd=npm+run+build&outputDir=dist)
 
 <br/>
 
